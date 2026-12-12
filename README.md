@@ -1,9 +1,31 @@
 # Årstiderna med Kotten – väder och kläder
 
-A Skolappar app for förskolan (children aged 3–5): the four Swedish seasons, the weather and what
-happens next in nature. Kotten guides the child; every instruction is spoken (recorded lines), so
-nothing needs to be read. Plain HTML, CSS and JavaScript, no build step, built on Skolappar's "grund"
-starter.
+Klä barnet efter vädret, sortera bilder till rätt årstid, följ trädet genom året och gissa vad som händer sen i naturen. Allt läses upp.
+
+![Årstiderna med Kotten – väder och kläder](https://www.skolappar.org/images/7a5e27359506d1b307274f700ebabca2.png)
+
+**Spela:** https://arstiderna.skolappar.org · **På Skolappar:** [skolappar.org/app/arstiderna](https://www.skolappar.org/app/arstiderna) · öppen källkod (MIT)
+
+## Om appen
+
+Kotten tar med barnet ut i årstiderna och vädret. Det regnar, snöar eller är soligt, och barnet drar rätt kläder till barnet på bilden. I de andra lekarna drar barnet snögubben, tussilagon, blåbären eller löven till rätt årstid, väljer hur trädet ser ut härnäst genom året och gissar vad som händer sen: snön smälter till vatten, pölen fryser till is, fröet blir en blomma. Allt läses upp med inspelad röst och visas med bilder, så barnet behöver inte kunna läsa. Ingen tidtagning och inga poäng att förlora.
+
+## Läroplanen
+
+Årstiderna med Kotten är gjord för förskolan och utgår från förskolans läroplan, Lpfö 18.
+
+No centralt innehåll in förskolan, so `curriculum.json` is `[]`. The app supports these goals
+(Lpfö 18, 2.2 Utveckling och lärande), in plain words:
+
+- förståelse för naturens kretslopp och för hur människor, natur och samhälle påverkar varandra
+  (the seasons in order, dressing for the weather)
+- förmåga att urskilja, utforska, ställa frågor om och samtala om naturvetenskap
+- kunskap om växter och djur samt enkla kemiska processer och fysikaliska fenomen (snow melts,
+  water freezes, a seed grows, eggs hatch, a caterpillar becomes a butterfly)
+
+## Om Skolappar
+
+Årstiderna med Kotten är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lpfö 18 för förskolan, Lgr22 för grundskolan), är gratis att använda och är öppen källkod. Årstiderna med Kotten körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Activities (a round is 4–6 pictures, then Kotten cheers and asks "en gång till?")
 
@@ -20,17 +42,6 @@ starter.
 A wrong try: the card wiggles, a ✗ shows, and Kotten says a hint. After two tries Kotten shows the
 answer (a pulsing ring and a pointing hand) and the child puts it in place. No timer, nothing to lose.
 
-## Lpfö 18 (förskolans läroplan)
-
-No centralt innehåll in förskolan, so `curriculum.json` is `[]`. The app supports these goals
-(Lpfö 18, 2.2 Utveckling och lärande), in plain words:
-
-- förståelse för naturens kretslopp och för hur människor, natur och samhälle påverkar varandra
-  (the seasons in order, dressing for the weather)
-- förmåga att urskilja, utforska, ställa frågor om och samtala om naturvetenskap
-- kunskap om växter och djur samt enkla kemiska processer och fysikaliska fenomen (snow melts,
-  water freezes, a seed grows, eggs hatch, a caterpillar becomes a butterfly)
-
 ## Files
 
 - `tasks.js` – the content: the four activities, their banks and every spoken line
@@ -46,3 +57,13 @@ No centralt innehåll in förskolan, so `curriculum.json` is `[]`. The app suppo
 
 Play data through Skolappar's snippet: `round_start`, `level` (activity 1–4), `hint` (a wrong try),
 `round_done` (percent right on the first try), `sound_off`.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
