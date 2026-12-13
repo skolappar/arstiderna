@@ -68,7 +68,7 @@ const SEASON_ITEMS = [
   { id: 'bad', season: 'sommar', alt: 'ett barn som badar i sjön', say: 'När badar man i sjön? Dra bilden till rätt årstid.' },
   { id: 'blabar', season: 'sommar', alt: 'blåbär', say: 'När kan man plocka blåbär i skogen? Dra dem till rätt årstid.' },
   { id: 'lov', season: 'host', alt: 'löv som faller', say: 'När blir löven gula och röda och faller ner? Dra bilden till rätt årstid.' },
-  { id: 'applen', season: 'host', alt: 'ett äppelträd med mogna äpplen', say: 'När är äpplena mogna? Dra dem till rätt årstid.' },
+  { id: 'applen', season: 'host', alt: 'en korg med mogna äpplen', say: 'När är äpplena mogna? Dra dem till rätt årstid.' },
 ];
 const SEASON_RIGHT = {
   vinter: 'Ja! På vintern.', var: 'Ja! På våren.', sommar: 'Ja! På sommaren.', host: 'Ja! På hösten.',
